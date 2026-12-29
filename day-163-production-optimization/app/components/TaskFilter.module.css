@@ -1,0 +1,124 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.filterButton {
+  padding: 9px 16px;
+  border: 1px solid #dbe2ea;
+  border-radius: 8px;
+  background: white;
+  color: #475569;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.filterButton:hover {
+  border-color: #2563eb;
+  color: #2563eb;
+}
+
+.filterButton:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 2px;
+}
+
+.active {
+  border-color: #1d4ed8;
+  background: #1d4ed8;
+  color: white;
+}
+
+.active:hover {
+  background: #1e40af;
+  color: white;
+}
+
+.resultCount {
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.taskList {
+  display: grid;
+  gap: 14px;
+}
+
+.taskCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 22px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: white;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.taskCard:hover {
+  border-color: #93c5fd;
+  transform: translateY(-2px);
+}
+
+.taskCard h2 {
+  margin-bottom: 7px;
+  color: #172033;
+  font-size: 1.05rem;
+}
+
+.taskCard p {
+  color: #64748b;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.status {
+  flex-shrink: 0;
+  padding: 6px 10px;
+  border-radius: 20px;
+  background: #f1f5f9;
+  color: #475569;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.Pending {
+  background: #fff7ed;
+  color: #c2410c;
+}
+
+.InProgress {
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+.Completed {
+  background: #f0fdf4;
+  color: #15803d;
+}
+
+.emptyMessage {
+  padding: 32px;
+  border: 1px dashed #cbd5e1;
+  border-radius: 12px;
+  color: #64748b;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .taskCard {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+}
